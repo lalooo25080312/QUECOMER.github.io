@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ebff94;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  color: #000000;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+form {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ff5858;
+}
+
+label {
+  display: block;
+  margin: 5px 0;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  font-size: 1em;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#buscarBtn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+#buscarBtn:hover {
+  background-color: #45a049;
+}
+
+#reiniciarBtn {
+  background-color: #f44336;
+  color: white;
+  margin-left: 10px;
+}
+
+#reiniciarBtn:hover {
+  background-color: #d32f2f;
+}
+
+#resultados {
+  margin-top: 25px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.receta {
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.receta:last-child {
+  border-bottom: none;
+}
